@@ -1,6 +1,6 @@
 # Snapchat Replica
 
-This project is a Java-based mobile application that replicates core Snapchat features, designed to help learn about mobile app development and building interactive UI/UX experiences.
+This project is a Java-based mobile application that replicates core Snapchat features, designed to help learn about mobile app development and building interactive UI/UX experiences. It is an old app that I have re-uploaded (originally from 2021)
 
 <p align="center">
   <img src="https://img.icons8.com/?size=256&id=13679&format=png" alt="Java" height="100">
